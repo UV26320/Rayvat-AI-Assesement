@@ -1,0 +1,19 @@
+LSTM Text Generation Samples
+============================
+
+Dataset: https://www.gutenberg.org/cache/epub/100/pg100.txt
+Token level: word
+Sequence length: 30
+Model: embedding=64, hidden=128, layers=1
+
+Sample 1
+Seed: to be or not to be
+Generated: to be or not to be a common s house enter lafew and parolles parolles me messenger i know not you parolles you shall take this lord of this time s the greatest i can make me this ring and i will not think that you will never you sir he may be here that i am not in the other of the other of the man of the world s name to the man is of a man for you to this man will be
+
+Sample 2
+Seed: the king and queen
+Generated: the king and queen the king we ll make thee but that you have you have heard to my heart and i will not not be well i have been it to the king i see me in the king i ll be gone to me to the other of this woman s part in the heart s fire and in their s house scene vii florence scene vii rome the camp scene vii florence scene iv v the king of florence s palace
+
+Sample 3
+Seed: love is a smoke
+Generated: love is a smoke to me and for our power i know him not well the king of a poor king s the world and your highness king is you to you you must to be the gods of this parolles my lord that i know it not to the gods but your majesty he does it is not well when you know not in my verse to caesar you do not i think your son shall be gone my lord to your mother

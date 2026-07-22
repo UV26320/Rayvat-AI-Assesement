@@ -1,0 +1,5 @@
+.venv/
+wheelhouse/
+__pycache__/
+*.pyc
+New_env/
